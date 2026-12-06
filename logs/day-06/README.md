@@ -1,7 +1,9 @@
 # Day 06: Laptop Remote Admin, the .local Trap, and a Hung Remote Desktop Service
 
 > **Date:** 2026-12-05
+> 
 > **Goal:** Put the Ubuntu laptop on the lab network as a remote admin station (NJG-0007), and design the travel router change (CHG-0003).
+> 
 > **Result:** ✅ NJG-0007 closed: the laptop has a wired lab connection, a DHCP reservation, working `nicea.local` lookups, and Remote Desktop to Decarabia. Along the way I fixed a Linux `.local` lookup problem, cleared a hung Remote Desktop service on the DC, and restored the lab's internet path. 🔄 CHG-0003 (travel router) is designed but not yet decided.
 
 ---
@@ -24,6 +26,10 @@
 14. [Skills Practiced and Cert Mapping](#14-skills-practiced-and-cert-mapping)
 
 ---
+
+<p align="center">
+  <img src="images/senior_technician.jpg" alt="Senior technician" width="500">
+</p>
 
 ## 1. Lab Snapshot
 
@@ -87,6 +93,15 @@ The new USB-C Ethernet adapter arrived, so I made a ~3 ft patch cable for it wit
 | 5 | Second, longer cable | ✅ | So the laptop and the rack panel could be used together |
 
 > 🧠 **Lesson:** With pass-through plugs, every wire has to come straight out the front before crimping, or the blade can't reach it.
+
+<table>
+  <tr>
+    <td><img src="images/network_crimp_01.jpg" alt="Network cable crimping, step 1" width="200"></td>
+    <td><img src="images/network_crimp_02.jpg" alt="Network cable crimping, step 2" width="200"></td>
+    <td><img src="images/network_crimp_03.jpg" alt="Network cable crimping, step 3" width="200"></td>
+    <td><img src="images/network_crimp_04.jpg" alt="Network cable crimping, step 4" width="200"></td>
+  </tr>
+</table>
 
 ---
 
@@ -250,6 +265,13 @@ Get-DhcpServerv4Reservation -ScopeId 192.168.0.0 | Format-List IPAddress, Name
 | 4 | Reservation and internet decision | ✅ Reserved at .105, internet allowed |
 
 **Result:** ✅ NJG-0007 closed.
+
+<table>
+  <tr>
+    <td><img src="images/remote_desktop_success.jpg" alt="Remote Desktop session to Decarabia connected" width="400"></td>
+    <td><img src="images/remote_laptop.jpg" alt="Ubuntu laptop used as the remote admin station" width="400"></td>
+  </tr>
+</table>
 
 ---
 
