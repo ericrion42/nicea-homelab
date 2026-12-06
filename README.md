@@ -1,4 +1,4 @@
-# Nicaea Homelab
+# Nicea Homelab
 
 This is a homelab environment I'm building to learn the kind of IT technician skills needed to set up, network, secure, monitor, and troubleshoot computer systems. I'm using a 10-inch mini rack to get hands-on experience as I prepare for IT and data center technician roles.
 <p align="center">
