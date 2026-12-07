@@ -1,7 +1,9 @@
 # Day 07: Backup Prep, a Rebuilt NAS, and Hourly Health Reports
 
 > **Date:** 2026-12-06
+> 
 > **Goal:** Start a backup, disaster recovery, scripting, and capacity-monitoring track modeled on a Systems Engineer I posting: get the NAS ready as a backup target and put health reporting in place on Windows and Linux.
+> 
 > **Result:** ✅ Hourly health reports now run on Decarabia (PowerShell + Task Scheduler) and Mothman (Bash + cron). The domain controller's clock was found on the wrong time zone with no time source and fixed. The NAS was brought onto the lab network, found to have no usable storage pool, factory-reset, and is rebuilding its RAID 5. 🔄 The first backup is still waiting on the NAS share.
 
 ---
